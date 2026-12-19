@@ -1,0 +1,4 @@
+game_id,date,opponent,location,mka_score,opp_score,is_real_data
+1,2026-09-12,Example Opponent A (NOT REAL),Home,28,14,false
+2,2026-09-19,Example Opponent B (NOT REAL),Away,21,24,false
+3,2026-09-26,Example Opponent C (NOT REAL),Home,35,17,false
