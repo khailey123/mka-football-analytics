@@ -1,0 +1,241 @@
+play_id,game_id,quarter,play_number,offense,direction,down,distance,start_yard_line,end_yard_line,start_hash,end_hash,play_type,result,primary_player_number,secondary_player_number,tackler_number,yards_gained,points,turnover,notes,is_real_data
+1,1,1,1,mka,right,2,11,34,46,Right,Left,Run,Touchdown,12,,,12,7,false,Synthetic example play (NOT REAL),false
+2,1,1,2,mka,right,3,11,28,40,Left,Middle,Pass,Touchdown,88,7,,12,7,false,Synthetic example play (NOT REAL),false
+3,1,1,3,mka,right,4,9,63,67,Right,Right,Run,Gain,4,,,4,0,false,Synthetic example play (NOT REAL),false
+4,1,1,4,mka,right,2,12,67,69,Middle,Left,Run,Gain,21,,,2,0,false,Synthetic example play (NOT REAL),false
+5,1,1,5,mka,right,1,10,63,70,Right,Left,Pass,Complete,7,12,,7,0,false,Synthetic example play (NOT REAL),false
+6,1,1,6,mka,right,1,10,23,28,Middle,Right,Penalty,Penalty,2,,,5,0,false,Synthetic example play (NOT REAL),false
+7,1,1,7,mka,right,4,11,52,56,Right,Left,Pass,Complete,7,7,,4,0,false,Synthetic example play (NOT REAL),false
+8,1,1,8,mka,right,4,7,47,63,Left,Right,Pass,First Down,88,12,,16,0,false,Synthetic example play (NOT REAL),false
+9,1,1,9,mka,right,4,8,71,71,Right,Left,Pass,Incomplete,24,7,,0,0,false,Synthetic example play (NOT REAL),false
+10,1,1,10,mka,right,1,10,67,78,Right,Middle,Pass,First Down,88,7,,11,0,false,Synthetic example play (NOT REAL),false
+11,1,1,11,opponent,left,1,10,48,34,Middle,Right,Run,First Down,,,55,14,0,false,Synthetic example play (NOT REAL),false
+12,1,1,12,opponent,left,1,10,68,56,Middle,Right,Run,Touchdown,,,52,12,7,false,Synthetic example play (NOT REAL),false
+13,1,1,13,opponent,left,2,11,56,49,Right,Right,Pass,Complete,,,44,7,0,false,Synthetic example play (NOT REAL),false
+14,1,1,14,opponent,left,2,12,49,38,Left,Right,Pass,Complete,,,55,11,0,false,Synthetic example play (NOT REAL),false
+15,1,1,15,opponent,left,1,10,51,44,Middle,Left,Pass,Complete,,,23,7,0,false,Synthetic example play (NOT REAL),false
+16,1,1,16,opponent,left,2,11,28,17,Left,Left,Pass,First Down,,,52,11,0,false,Synthetic example play (NOT REAL),false
+17,1,1,17,opponent,left,2,6,66,57,Right,Middle,Run,First Down,,,23,9,0,false,Synthetic example play (NOT REAL),false
+18,1,1,18,opponent,left,1,10,21,17,Right,Middle,Pass,Complete,,,55,4,0,false,Synthetic example play (NOT REAL),false
+19,1,1,19,opponent,left,2,8,37,39,Right,Left,Run,No Gain,,,52,-2,0,false,Synthetic example play (NOT REAL),false
+20,1,1,20,opponent,left,1,10,61,57,Left,Middle,Run,Gain,,,44,4,0,false,Synthetic example play (NOT REAL),false
+21,1,2,21,mka,right,1,10,41,36,Left,Right,Penalty,Penalty,7,,,-5,0,false,Synthetic example play (NOT REAL),false
+22,1,2,22,mka,right,3,8,70,84,Middle,Right,Run,First Down,88,,,14,0,false,Synthetic example play (NOT REAL),false
+23,1,2,23,mka,right,4,12,69,69,Left,Middle,Pass,Incomplete,2,12,,0,0,false,Synthetic example play (NOT REAL),false
+24,1,2,24,mka,right,3,5,80,92,Left,Left,Pass,Touchdown,21,7,,12,7,false,Synthetic example play (NOT REAL),false
+25,1,2,25,mka,right,1,10,22,34,Left,Right,Run,Touchdown,2,,,12,7,false,Synthetic example play (NOT REAL),false
+26,1,2,26,mka,right,1,10,50,57,Middle,Middle,Pass,Complete,11,7,,7,0,false,Synthetic example play (NOT REAL),false
+27,1,2,27,mka,right,2,5,25,25,Left,Left,Pass,Incomplete,4,12,,0,0,false,Synthetic example play (NOT REAL),false
+28,1,2,28,mka,right,1,10,54,58,Right,Middle,Run,Gain,24,,,4,0,false,Synthetic example play (NOT REAL),false
+29,1,2,29,mka,right,4,9,39,46,Right,Left,Pass,Complete,4,12,,7,0,false,Synthetic example play (NOT REAL),false
+30,1,2,30,mka,right,1,10,36,36,Left,Left,Pass,Incomplete,24,7,,0,0,false,Synthetic example play (NOT REAL),false
+31,1,2,31,opponent,left,1,10,73,62,Left,Left,Pass,First Down,,,23,11,0,false,Synthetic example play (NOT REAL),false
+32,1,2,32,opponent,left,1,10,73,83,Right,Middle,Penalty,Penalty,,,23,-10,0,false,Synthetic example play (NOT REAL),false
+33,1,2,33,opponent,left,3,7,55,31,Right,Right,Pass,Touchdown,,,44,24,7,false,Synthetic example play (NOT REAL),false
+34,1,2,34,opponent,left,1,10,29,25,Right,Right,Run,Gain,,,23,4,0,false,Synthetic example play (NOT REAL),false
+35,1,2,35,opponent,left,1,10,32,37,Right,Left,Penalty,Penalty,,,52,-5,0,false,Synthetic example play (NOT REAL),false
+36,1,2,36,opponent,left,2,11,43,38,Right,Middle,Penalty,Penalty,,,44,5,0,false,Synthetic example play (NOT REAL),false
+37,1,2,37,opponent,left,2,7,74,65,Middle,Left,Run,First Down,,,55,9,0,false,Synthetic example play (NOT REAL),false
+38,1,2,38,opponent,left,2,9,66,55,Middle,Middle,Pass,First Down,,,55,11,0,false,Synthetic example play (NOT REAL),false
+39,1,2,39,opponent,left,2,7,32,26,Left,Left,Run,Gain,,,23,6,0,false,Synthetic example play (NOT REAL),false
+40,1,2,40,opponent,left,2,6,59,64,Middle,Middle,Penalty,Penalty,,,23,-5,0,false,Synthetic example play (NOT REAL),false
+41,1,3,41,mka,right,2,6,32,36,Left,Right,Run,Gain,12,,,4,0,false,Synthetic example play (NOT REAL),false
+42,1,3,42,mka,right,1,10,39,63,Left,Middle,Pass,First Down,24,12,,24,0,false,Synthetic example play (NOT REAL),false
+43,1,3,43,mka,right,2,5,77,77,Left,Right,Pass,Incomplete,21,7,,0,0,false,Synthetic example play (NOT REAL),false
+44,1,3,44,mka,right,2,4,78,89,Middle,Left,Pass,First Down,7,12,,11,0,false,Synthetic example play (NOT REAL),false
+45,1,3,45,mka,right,2,7,47,54,Middle,Left,Pass,First Down,88,7,,7,0,false,Synthetic example play (NOT REAL),false
+46,1,3,46,mka,right,1,10,65,69,Middle,Right,Pass,Complete,2,7,,4,0,false,Synthetic example play (NOT REAL),false
+47,1,3,47,mka,right,3,11,65,79,Left,Middle,Run,First Down,2,,,14,0,false,Synthetic example play (NOT REAL),false
+48,1,3,48,mka,right,3,2,45,45,Middle,Left,Pass,Incomplete,2,7,,0,0,false,Synthetic example play (NOT REAL),false
+49,1,3,49,mka,right,2,4,59,59,Right,Middle,Pass,Incomplete,11,7,,0,0,false,Synthetic example play (NOT REAL),false
+50,1,3,50,mka,right,3,11,22,26,Right,Left,Pass,Complete,7,7,,4,0,false,Synthetic example play (NOT REAL),false
+51,1,3,51,opponent,left,1,10,77,70,Middle,Middle,Pass,Complete,,,44,7,0,false,Synthetic example play (NOT REAL),false
+52,1,3,52,opponent,left,3,6,25,25,Middle,Middle,Pass,Incomplete,,,44,0,0,false,Synthetic example play (NOT REAL),false
+53,1,3,53,opponent,left,1,10,76,65,Left,Middle,Pass,First Down,,,44,11,0,false,Synthetic example play (NOT REAL),false
+54,1,3,54,opponent,left,4,5,29,18,Left,Right,Pass,First Down,,,52,11,0,false,Synthetic example play (NOT REAL),false
+55,1,3,55,opponent,left,3,12,70,66,Right,Middle,Run,Gain,,,23,4,0,false,Synthetic example play (NOT REAL),false
+56,1,3,56,opponent,left,2,12,79,75,Middle,Right,Pass,Complete,,,23,4,0,false,Synthetic example play (NOT REAL),false
+57,1,3,57,opponent,left,1,10,34,24,Right,Left,Penalty,Penalty,,,23,10,0,false,Synthetic example play (NOT REAL),false
+58,1,3,58,opponent,left,1,10,32,32,Left,Middle,Pass,Incomplete,,,52,0,0,false,Synthetic example play (NOT REAL),false
+59,1,3,59,opponent,left,1,10,78,69,Left,Left,Run,Gain,,,44,9,0,false,Synthetic example play (NOT REAL),false
+60,1,3,60,opponent,left,2,9,64,69,Right,Right,Penalty,Penalty,,,52,-5,0,false,Synthetic example play (NOT REAL),false
+61,1,4,61,mka,right,2,5,34,40,Left,Left,Run,First Down,21,,,6,0,false,Synthetic example play (NOT REAL),false
+62,1,4,62,mka,right,3,9,39,39,Right,Left,Pass,Incomplete,12,12,,0,0,false,Synthetic example play (NOT REAL),false
+63,1,4,63,mka,right,1,10,63,69,Left,Right,Run,Gain,2,,,6,0,false,Synthetic example play (NOT REAL),false
+64,1,4,64,mka,right,1,10,78,85,Right,Middle,Pass,Complete,21,7,,7,0,false,Synthetic example play (NOT REAL),false
+65,1,4,65,mka,right,1,10,63,63,Right,Right,Pass,Incomplete,11,7,,0,0,false,Synthetic example play (NOT REAL),false
+66,1,4,66,mka,right,2,11,39,39,Right,Middle,Pass,Incomplete,11,7,,0,0,false,Synthetic example play (NOT REAL),false
+67,1,4,67,mka,right,1,10,74,76,Middle,Middle,Run,Gain,11,,,2,0,false,Synthetic example play (NOT REAL),false
+68,1,4,68,mka,right,4,7,77,77,Left,Middle,Pass,Incomplete,11,7,,0,0,false,Synthetic example play (NOT REAL),false
+69,1,4,69,mka,right,1,10,41,41,Left,Left,Pass,Incomplete,12,7,,0,0,false,Synthetic example play (NOT REAL),false
+70,1,4,70,mka,right,3,6,42,40,Left,Left,Run,No Gain,88,,,-2,0,false,Synthetic example play (NOT REAL),false
+71,1,4,71,opponent,left,3,3,35,24,Left,Left,Pass,First Down,,,55,11,0,false,Synthetic example play (NOT REAL),false
+72,1,4,72,opponent,left,3,9,25,21,Middle,Left,Pass,Complete,,,44,4,0,false,Synthetic example play (NOT REAL),false
+73,1,4,73,opponent,left,2,2,69,62,Left,Middle,Pass,First Down,,,55,7,0,false,Synthetic example play (NOT REAL),false
+74,1,4,74,opponent,left,2,9,48,48,Right,Left,Pass,Incomplete,,,44,0,0,false,Synthetic example play (NOT REAL),false
+75,1,4,75,opponent,left,2,6,55,55,Middle,Right,Pass,Incomplete,,,55,0,0,false,Synthetic example play (NOT REAL),false
+76,1,4,76,opponent,left,3,8,45,43,Right,Right,Run,Gain,,,52,2,0,false,Synthetic example play (NOT REAL),false
+77,1,4,77,opponent,left,2,12,61,59,Right,Right,Run,Gain,,,55,2,0,false,Synthetic example play (NOT REAL),false
+78,1,4,78,opponent,left,2,6,62,58,Middle,Left,Pass,Complete,,,55,4,0,false,Synthetic example play (NOT REAL),false
+79,1,4,79,opponent,left,2,7,46,42,Middle,Right,Run,Gain,,,55,4,0,false,Synthetic example play (NOT REAL),false
+80,1,4,80,opponent,left,1,10,55,46,Right,Right,Run,Gain,,,23,9,0,false,Synthetic example play (NOT REAL),false
+81,2,1,1,mka,right,4,5,54,66,Middle,Left,Pass,Touchdown,24,12,,12,7,false,Synthetic example play (NOT REAL),false
+82,2,1,2,mka,right,2,12,62,69,Left,Middle,Pass,Complete,21,12,,7,0,false,Synthetic example play (NOT REAL),false
+83,2,1,3,mka,right,1,10,44,56,Right,Middle,Run,Touchdown,11,,,12,7,false,Synthetic example play (NOT REAL),false
+84,2,1,4,mka,right,3,9,26,42,Right,Middle,Pass,First Down,21,12,,16,0,false,Synthetic example play (NOT REAL),false
+85,2,1,5,mka,right,1,10,57,55,Right,Middle,Run,No Gain,4,,,-2,0,false,Synthetic example play (NOT REAL),false
+86,2,1,6,mka,right,3,4,42,44,Right,Middle,Run,Gain,88,,,2,0,false,Synthetic example play (NOT REAL),false
+87,2,1,7,mka,right,1,10,42,44,Left,Left,Run,Gain,24,,,2,0,false,Synthetic example play (NOT REAL),false
+88,2,1,8,mka,right,1,10,55,89,Middle,Right,Pass,First Down,2,12,,34,0,false,Synthetic example play (NOT REAL),false
+89,2,1,9,mka,right,1,10,42,48,Left,Middle,Run,Gain,4,,,6,0,false,Synthetic example play (NOT REAL),false
+90,2,1,10,mka,right,1,10,70,77,Middle,Left,Pass,Complete,24,12,,7,0,false,Synthetic example play (NOT REAL),false
+91,2,1,11,opponent,left,1,10,80,78,Middle,Left,Run,Gain,,,23,2,0,false,Synthetic example play (NOT REAL),false
+92,2,1,12,opponent,left,2,12,68,64,Right,Left,Run,Fumble,,,44,4,0,true,Synthetic example play (NOT REAL),false
+93,2,1,13,opponent,left,3,4,61,49,Middle,Left,Run,Touchdown,,,44,12,7,false,Synthetic example play (NOT REAL),false
+94,2,1,14,opponent,left,1,10,41,41,Right,Middle,Pass,Incomplete,,,55,0,0,false,Synthetic example play (NOT REAL),false
+95,2,1,15,opponent,left,4,3,67,67,Left,Left,Run,No Gain,,,23,0,0,false,Synthetic example play (NOT REAL),false
+96,2,1,16,opponent,left,2,3,49,37,Left,Left,Run,Touchdown,,,52,12,7,false,Synthetic example play (NOT REAL),false
+97,2,1,17,opponent,left,2,10,62,53,Left,Right,Run,Gain,,,23,9,0,false,Synthetic example play (NOT REAL),false
+98,2,1,18,opponent,left,2,9,58,54,Right,Left,Run,Gain,,,44,4,0,false,Synthetic example play (NOT REAL),false
+99,2,1,19,opponent,left,4,4,26,0,Right,Left,Pass,First Down,,,23,34,0,false,Synthetic example play (NOT REAL),false
+100,2,1,20,opponent,left,4,10,37,37,Right,Middle,Run,No Gain,,,55,0,0,false,Synthetic example play (NOT REAL),false
+101,2,2,21,mka,right,1,10,48,53,Middle,Middle,Penalty,Penalty,11,,,5,0,false,Synthetic example play (NOT REAL),false
+102,2,2,22,mka,right,1,10,48,43,Right,Middle,Penalty,Penalty,7,,,-5,0,false,Synthetic example play (NOT REAL),false
+103,2,2,23,mka,right,1,10,31,29,Right,Right,Run,No Gain,21,,,-2,0,false,Synthetic example play (NOT REAL),false
+104,2,2,24,mka,right,1,10,24,48,Right,Left,Pass,First Down,7,7,,24,0,false,Synthetic example play (NOT REAL),false
+105,2,2,25,mka,right,1,10,29,35,Middle,Right,Run,Gain,11,,,6,0,false,Synthetic example play (NOT REAL),false
+106,2,2,26,mka,right,1,10,54,66,Left,Middle,Run,Touchdown,24,,,12,7,false,Synthetic example play (NOT REAL),false
+107,2,2,27,mka,right,2,5,44,55,Right,Left,Pass,First Down,21,12,,11,0,false,Synthetic example play (NOT REAL),false
+108,2,2,28,mka,right,2,8,59,59,Left,Middle,Pass,Incomplete,11,7,,0,0,false,Synthetic example play (NOT REAL),false
+109,2,2,29,mka,right,1,10,50,52,Left,Right,Run,Gain,24,,,2,0,false,Synthetic example play (NOT REAL),false
+110,2,2,30,mka,right,1,10,23,29,Left,Right,Run,Gain,4,,,6,0,false,Synthetic example play (NOT REAL),false
+111,2,2,31,opponent,left,1,10,67,56,Middle,Left,Pass,First Down,,,52,11,0,false,Synthetic example play (NOT REAL),false
+112,2,2,32,opponent,left,1,10,79,65,Right,Right,Run,First Down,,,23,14,0,false,Synthetic example play (NOT REAL),false
+113,2,2,33,opponent,left,3,2,30,23,Left,Left,Pass,First Down,,,23,7,0,false,Synthetic example play (NOT REAL),false
+114,2,2,34,opponent,left,4,9,64,58,Right,Left,Run,Gain,,,23,6,0,false,Synthetic example play (NOT REAL),false
+115,2,2,35,opponent,left,1,10,63,65,Middle,Right,Run,No Gain,,,44,-2,0,false,Synthetic example play (NOT REAL),false
+116,2,2,36,opponent,left,1,10,50,41,Right,Right,Run,Gain,,,55,9,0,false,Synthetic example play (NOT REAL),false
+117,2,2,37,opponent,left,4,12,51,39,Middle,Right,Pass,Touchdown,,,44,12,7,false,Synthetic example play (NOT REAL),false
+118,2,2,38,opponent,left,2,6,70,68,Middle,Middle,Run,Gain,,,23,2,0,false,Synthetic example play (NOT REAL),false
+119,2,2,39,opponent,left,2,10,32,23,Middle,Middle,Run,Gain,,,44,9,0,false,Synthetic example play (NOT REAL),false
+120,2,2,40,opponent,left,1,10,70,70,Middle,Middle,Pass,Incomplete,,,44,0,0,false,Synthetic example play (NOT REAL),false
+121,2,3,41,mka,right,2,12,77,77,Left,Middle,Run,No Gain,21,,,0,0,false,Synthetic example play (NOT REAL),false
+122,2,3,42,mka,right,2,12,78,80,Middle,Middle,Run,Gain,21,,,2,0,false,Synthetic example play (NOT REAL),false
+123,2,3,43,mka,right,3,11,28,28,Right,Right,Pass,Incomplete,4,12,,0,0,false,Synthetic example play (NOT REAL),false
+124,2,3,44,mka,right,1,10,42,48,Middle,Right,Run,Gain,4,,,6,0,false,Synthetic example play (NOT REAL),false
+125,2,3,45,mka,right,4,9,41,57,Left,Left,Pass,First Down,7,7,,16,0,false,Synthetic example play (NOT REAL),false
+126,2,3,46,mka,right,1,10,26,26,Left,Left,Pass,Incomplete,24,12,,0,0,false,Synthetic example play (NOT REAL),false
+127,2,3,47,mka,right,1,10,22,31,Middle,Right,Run,Gain,88,,,9,0,false,Synthetic example play (NOT REAL),false
+128,2,3,48,mka,right,1,10,47,56,Right,Left,Run,Gain,2,,,9,0,false,Synthetic example play (NOT REAL),false
+129,2,3,49,mka,right,1,10,76,83,Left,Left,Pass,Complete,21,7,,7,0,false,Synthetic example play (NOT REAL),false
+130,2,3,50,mka,right,4,2,64,68,Middle,Left,Run,First Down,11,,,4,0,false,Synthetic example play (NOT REAL),false
+131,2,3,51,opponent,left,2,12,49,45,Right,Middle,Run,Gain,,,44,4,0,false,Synthetic example play (NOT REAL),false
+132,2,3,52,opponent,left,3,12,51,29,Middle,Middle,Run,First Down,,,52,22,0,false,Synthetic example play (NOT REAL),false
+133,2,3,53,opponent,left,2,5,27,27,Left,Left,Pass,Incomplete,,,44,0,0,false,Synthetic example play (NOT REAL),false
+134,2,3,54,opponent,left,2,4,56,32,Left,Right,Pass,First Down,,,55,24,0,false,Synthetic example play (NOT REAL),false
+135,2,3,55,opponent,left,1,10,76,78,Middle,Middle,Run,No Gain,,,52,-2,0,false,Synthetic example play (NOT REAL),false
+136,2,3,56,opponent,left,1,10,27,27,Middle,Right,Run,No Gain,,,55,0,0,false,Synthetic example play (NOT REAL),false
+137,2,3,57,opponent,left,1,10,27,25,Middle,Middle,Run,Gain,,,52,2,0,false,Synthetic example play (NOT REAL),false
+138,2,3,58,opponent,left,2,3,37,35,Left,Left,Run,Gain,,,23,2,0,false,Synthetic example play (NOT REAL),false
+139,2,3,59,opponent,left,2,4,79,68,Right,Middle,Pass,First Down,,,55,11,0,false,Synthetic example play (NOT REAL),false
+140,2,3,60,opponent,left,3,8,76,52,Middle,Right,Pass,First Down,,,55,24,0,false,Synthetic example play (NOT REAL),false
+141,2,4,61,mka,right,2,6,47,47,Middle,Right,Pass,Interception,24,7,,0,0,true,Synthetic example play (NOT REAL),false
+142,2,4,62,mka,right,3,9,64,66,Middle,Left,Run,Gain,7,,,2,0,false,Synthetic example play (NOT REAL),false
+143,2,4,63,mka,right,1,10,59,63,Middle,Right,Pass,Complete,11,7,,4,0,false,Synthetic example play (NOT REAL),false
+144,2,4,64,mka,right,2,4,21,55,Right,Middle,Pass,First Down,11,7,,34,0,false,Synthetic example play (NOT REAL),false
+145,2,4,65,mka,right,1,10,77,77,Left,Right,Pass,Interception,4,7,,0,0,true,Synthetic example play (NOT REAL),false
+146,2,4,66,mka,right,2,7,55,64,Left,Middle,Run,First Down,11,,,9,0,false,Synthetic example play (NOT REAL),false
+147,2,4,67,mka,right,4,3,71,73,Right,Middle,Run,Gain,11,,,2,0,false,Synthetic example play (NOT REAL),false
+148,2,4,68,mka,right,3,6,49,49,Left,Left,Run,No Gain,4,,,0,0,false,Synthetic example play (NOT REAL),false
+149,2,4,69,mka,right,2,2,58,58,Right,Right,Pass,Incomplete,12,7,,0,0,false,Synthetic example play (NOT REAL),false
+150,2,4,70,mka,right,2,6,36,38,Left,Right,Run,Gain,21,,,2,0,false,Synthetic example play (NOT REAL),false
+151,2,4,71,opponent,left,3,4,67,67,Right,Middle,Field Goal,Good,,,52,0,3,false,Synthetic example play (NOT REAL),false
+152,2,4,72,opponent,left,3,3,39,41,Middle,Middle,Run,No Gain,,,55,-2,0,false,Synthetic example play (NOT REAL),false
+153,2,4,73,opponent,left,1,10,68,64,Middle,Middle,Run,Gain,,,52,4,0,false,Synthetic example play (NOT REAL),false
+154,2,4,74,opponent,left,2,12,74,67,Right,Right,Pass,Complete,,,23,7,0,false,Synthetic example play (NOT REAL),false
+155,2,4,75,opponent,left,2,3,35,31,Right,Middle,Run,First Down,,,52,4,0,false,Synthetic example play (NOT REAL),false
+156,2,4,76,opponent,left,3,11,33,43,Left,Left,Penalty,Penalty,,,23,-10,0,false,Synthetic example play (NOT REAL),false
+157,2,4,77,opponent,left,1,10,69,67,Left,Left,Run,Gain,,,44,2,0,false,Synthetic example play (NOT REAL),false
+158,2,4,78,opponent,left,2,3,69,53,Middle,Right,Pass,First Down,,,44,16,0,false,Synthetic example play (NOT REAL),false
+159,2,4,79,opponent,left,2,10,20,11,Left,Left,Run,Gain,,,55,9,0,false,Synthetic example play (NOT REAL),false
+160,2,4,80,opponent,left,2,7,25,18,Right,Middle,Pass,First Down,,,52,7,0,false,Synthetic example play (NOT REAL),false
+161,3,1,1,mka,right,2,6,40,54,Middle,Left,Run,Touchdown,12,,,14,7,false,Synthetic example play (NOT REAL),false
+162,3,1,2,mka,right,4,11,69,74,Middle,Middle,Penalty,Penalty,4,,,5,0,false,Synthetic example play (NOT REAL),false
+163,3,1,3,mka,right,4,7,35,51,Middle,Middle,Pass,First Down,88,7,,16,0,false,Synthetic example play (NOT REAL),false
+164,3,1,4,mka,right,4,5,61,85,Middle,Middle,Pass,First Down,4,12,,24,0,false,Synthetic example play (NOT REAL),false
+165,3,1,5,mka,right,1,10,65,87,Right,Left,Run,Touchdown,12,,,22,7,false,Synthetic example play (NOT REAL),false
+166,3,1,6,mka,right,1,10,33,33,Middle,Middle,Run,No Gain,7,,,0,0,false,Synthetic example play (NOT REAL),false
+167,3,1,7,mka,right,3,10,36,43,Right,Right,Pass,Complete,24,7,,7,0,false,Synthetic example play (NOT REAL),false
+168,3,1,8,mka,right,4,7,21,33,Left,Right,Run,Touchdown,7,,,12,7,false,Synthetic example play (NOT REAL),false
+169,3,1,9,mka,right,1,10,49,53,Left,Right,Run,Gain,4,,,4,0,false,Synthetic example play (NOT REAL),false
+170,3,1,10,mka,right,3,2,64,70,Right,Middle,Run,First Down,11,,,6,0,false,Synthetic example play (NOT REAL),false
+171,3,1,11,opponent,left,3,8,64,52,Middle,Middle,Pass,Touchdown,,,23,12,7,false,Synthetic example play (NOT REAL),false
+172,3,1,12,opponent,left,1,10,27,29,Right,Left,Run,No Gain,,,52,-2,0,false,Synthetic example play (NOT REAL),false
+173,3,1,13,opponent,left,3,10,41,41,Left,Right,Pass,Incomplete,,,55,0,0,false,Synthetic example play (NOT REAL),false
+174,3,1,14,opponent,left,2,11,42,32,Left,Middle,Penalty,Penalty,,,44,10,0,false,Synthetic example play (NOT REAL),false
+175,3,1,15,opponent,left,3,7,61,45,Middle,Right,Pass,First Down,,,55,16,0,false,Synthetic example play (NOT REAL),false
+176,3,1,16,opponent,left,4,6,23,23,Right,Right,Pass,Incomplete,,,23,0,0,false,Synthetic example play (NOT REAL),false
+177,3,1,17,opponent,left,2,7,35,31,Middle,Middle,Run,Gain,,,44,4,0,false,Synthetic example play (NOT REAL),false
+178,3,1,18,opponent,left,1,10,72,66,Middle,Middle,Run,Gain,,,52,6,0,false,Synthetic example play (NOT REAL),false
+179,3,1,19,opponent,left,2,5,26,2,Middle,Middle,Pass,First Down,,,52,24,0,false,Synthetic example play (NOT REAL),false
+180,3,1,20,opponent,left,1,10,39,33,Right,Right,Run,Gain,,,44,6,0,false,Synthetic example play (NOT REAL),false
+181,3,2,21,mka,right,1,10,62,62,Right,Middle,Pass,Incomplete,11,7,,0,0,false,Synthetic example play (NOT REAL),false
+182,3,2,22,mka,right,3,7,21,43,Left,Middle,Run,First Down,2,,,22,0,false,Synthetic example play (NOT REAL),false
+183,3,2,23,mka,right,3,5,30,46,Left,Middle,Pass,Touchdown,11,12,,16,7,false,Synthetic example play (NOT REAL),false
+184,3,2,24,mka,right,3,5,68,68,Right,Middle,Pass,Incomplete,21,7,,0,0,false,Synthetic example play (NOT REAL),false
+185,3,2,25,mka,right,1,10,70,72,Middle,Middle,Run,Gain,4,,,2,0,false,Synthetic example play (NOT REAL),false
+186,3,2,26,mka,right,1,10,39,39,Left,Left,Pass,Incomplete,4,7,,0,0,false,Synthetic example play (NOT REAL),false
+187,3,2,27,mka,right,1,10,20,44,Middle,Right,Pass,First Down,11,12,,24,0,false,Synthetic example play (NOT REAL),false
+188,3,2,28,mka,right,3,5,31,45,Left,Right,Run,Touchdown,12,,,14,7,false,Synthetic example play (NOT REAL),false
+189,3,2,29,mka,right,3,9,59,59,Left,Right,Pass,Incomplete,21,7,,0,0,false,Synthetic example play (NOT REAL),false
+190,3,2,30,mka,right,1,10,63,63,Right,Left,Run,No Gain,12,,,0,0,false,Synthetic example play (NOT REAL),false
+191,3,2,31,opponent,left,1,10,53,43,Left,Left,Penalty,Penalty,,,52,10,0,false,Synthetic example play (NOT REAL),false
+192,3,2,32,opponent,left,2,7,50,44,Right,Left,Run,Gain,,,23,6,0,false,Synthetic example play (NOT REAL),false
+193,3,2,33,opponent,left,2,5,75,75,Right,Right,Pass,Incomplete,,,55,0,0,false,Synthetic example play (NOT REAL),false
+194,3,2,34,opponent,left,1,10,44,44,Middle,Left,Pass,Incomplete,,,44,0,0,false,Synthetic example play (NOT REAL),false
+195,3,2,35,opponent,left,1,10,44,33,Middle,Middle,Pass,First Down,,,52,11,0,false,Synthetic example play (NOT REAL),false
+196,3,2,36,opponent,left,3,11,21,26,Left,Middle,Penalty,Penalty,,,55,-5,0,false,Synthetic example play (NOT REAL),false
+197,3,2,37,opponent,left,1,10,77,63,Right,Left,Run,First Down,,,23,14,0,false,Synthetic example play (NOT REAL),false
+198,3,2,38,opponent,left,1,10,80,80,Left,Right,Run,No Gain,,,52,0,0,false,Synthetic example play (NOT REAL),false
+199,3,2,39,opponent,left,2,10,63,65,Right,Middle,Run,No Gain,,,23,-2,0,false,Synthetic example play (NOT REAL),false
+200,3,2,40,opponent,left,2,12,36,22,Left,Middle,Run,First Down,,,44,14,0,false,Synthetic example play (NOT REAL),false
+201,3,3,41,mka,right,2,5,65,63,Middle,Right,Run,No Gain,88,,,-2,0,false,Synthetic example play (NOT REAL),false
+202,3,3,42,mka,right,1,10,40,40,Right,Right,Run,No Gain,11,,,0,0,false,Synthetic example play (NOT REAL),false
+203,3,3,43,mka,right,1,10,34,38,Left,Middle,Run,Gain,12,,,4,0,false,Synthetic example play (NOT REAL),false
+204,3,3,44,mka,right,2,11,25,25,Middle,Right,Run,No Gain,24,,,0,0,false,Synthetic example play (NOT REAL),false
+205,3,3,45,mka,right,2,4,35,59,Left,Right,Pass,First Down,12,7,,24,0,false,Synthetic example play (NOT REAL),false
+206,3,3,46,mka,right,2,10,26,26,Right,Middle,Pass,Incomplete,11,12,,0,0,false,Synthetic example play (NOT REAL),false
+207,3,3,47,mka,right,3,9,22,26,Right,Right,Run,Gain,21,,,4,0,false,Synthetic example play (NOT REAL),false
+208,3,3,48,mka,right,2,8,31,35,Middle,Right,Pass,Complete,4,7,,4,0,false,Synthetic example play (NOT REAL),false
+209,3,3,49,mka,right,2,8,77,77,Left,Middle,Run,No Gain,7,,,0,0,false,Synthetic example play (NOT REAL),false
+210,3,3,50,mka,right,2,3,64,64,Left,Middle,Pass,Incomplete,2,7,,0,0,false,Synthetic example play (NOT REAL),false
+211,3,3,51,opponent,left,4,2,49,38,Middle,Right,Pass,First Down,,,44,11,0,false,Synthetic example play (NOT REAL),false
+212,3,3,52,opponent,left,2,7,37,25,Middle,Middle,Run,Touchdown,,,55,12,7,false,Synthetic example play (NOT REAL),false
+213,3,3,53,opponent,left,2,7,60,38,Left,Left,Run,Fumble,,,55,22,0,true,Synthetic example play (NOT REAL),false
+214,3,3,54,opponent,left,1,10,66,66,Right,Right,Pass,Incomplete,,,44,0,0,false,Synthetic example play (NOT REAL),false
+215,3,3,55,opponent,left,3,3,29,18,Right,Right,Pass,First Down,,,52,11,0,false,Synthetic example play (NOT REAL),false
+216,3,3,56,opponent,left,1,10,64,74,Right,Right,Penalty,Penalty,,,44,-10,0,false,Synthetic example play (NOT REAL),false
+217,3,3,57,opponent,left,2,8,51,45,Right,Left,Run,Gain,,,52,6,0,false,Synthetic example play (NOT REAL),false
+218,3,3,58,opponent,left,2,5,70,70,Left,Middle,Pass,Incomplete,,,44,0,0,false,Synthetic example play (NOT REAL),false
+219,3,3,59,opponent,left,2,11,44,46,Left,Left,Run,No Gain,,,52,-2,0,false,Synthetic example play (NOT REAL),false
+220,3,3,60,opponent,left,4,6,54,54,Middle,Left,Pass,Incomplete,,,44,0,0,false,Synthetic example play (NOT REAL),false
+221,3,4,61,mka,right,2,5,20,24,Left,Middle,Run,Gain,4,,,4,0,false,Synthetic example play (NOT REAL),false
+222,3,4,62,mka,right,3,3,80,82,Middle,Left,Run,Gain,21,,,2,0,false,Synthetic example play (NOT REAL),false
+223,3,4,63,mka,right,1,10,41,47,Middle,Left,Run,Gain,21,,,6,0,false,Synthetic example play (NOT REAL),false
+224,3,4,64,mka,right,2,5,25,39,Right,Middle,Run,First Down,21,,,14,0,false,Synthetic example play (NOT REAL),false
+225,3,4,65,mka,right,2,5,43,47,Middle,Middle,Run,Gain,7,,,4,0,false,Synthetic example play (NOT REAL),false
+226,3,4,66,mka,right,2,12,75,82,Right,Left,Pass,Complete,21,12,,7,0,false,Synthetic example play (NOT REAL),false
+227,3,4,67,mka,right,1,10,34,38,Middle,Right,Run,Gain,12,,,4,0,false,Synthetic example play (NOT REAL),false
+228,3,4,68,mka,right,1,10,32,41,Right,Right,Run,Gain,2,,,9,0,false,Synthetic example play (NOT REAL),false
+229,3,4,69,mka,right,1,10,33,39,Left,Left,Run,Gain,21,,,6,0,false,Synthetic example play (NOT REAL),false
+230,3,4,70,mka,right,3,8,62,86,Middle,Middle,Pass,First Down,2,12,,24,0,false,Synthetic example play (NOT REAL),false
+231,3,4,71,opponent,left,1,10,30,30,Left,Right,Field Goal,Good,,,44,0,3,false,Synthetic example play (NOT REAL),false
+232,3,4,72,opponent,left,3,5,33,31,Middle,Left,Run,Gain,,,55,2,0,false,Synthetic example play (NOT REAL),false
+233,3,4,73,opponent,left,2,8,54,40,Left,Middle,Run,First Down,,,52,14,0,false,Synthetic example play (NOT REAL),false
+234,3,4,74,opponent,left,2,11,60,56,Middle,Middle,Run,Gain,,,55,4,0,false,Synthetic example play (NOT REAL),false
+235,3,4,75,opponent,left,4,4,42,38,Middle,Left,Run,First Down,,,52,4,0,false,Synthetic example play (NOT REAL),false
+236,3,4,76,opponent,left,1,10,63,47,Middle,Middle,Pass,First Down,,,44,16,0,false,Synthetic example play (NOT REAL),false
+237,3,4,77,opponent,left,1,10,71,64,Right,Right,Pass,Complete,,,23,7,0,false,Synthetic example play (NOT REAL),false
+238,3,4,78,opponent,left,2,5,48,41,Left,Middle,Pass,First Down,,,23,7,0,false,Synthetic example play (NOT REAL),false
+239,3,4,79,opponent,left,3,5,54,48,Middle,Middle,Run,First Down,,,23,6,0,false,Synthetic example play (NOT REAL),false
+240,3,4,80,opponent,left,2,3,64,64,Left,Middle,Pass,Incomplete,,,23,0,0,false,Synthetic example play (NOT REAL),false
